@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="DemoblazeSuite" thread-count="1" verbose="2">
+    <test name="Cart Tests">
+        <classes>
+            <class name="org.example.CartTests">
+                <methods>
+                    <include name="testTC_CART_01_AddProduct" />
+                    <include name="testTC_CART_02_AddMultipleProducts" />
+                    <include name="testTC_CART_03_DeleteProduct" />
+                    <include name="testTC_CART_04_CartPersistence" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
